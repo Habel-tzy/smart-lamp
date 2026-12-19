@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "527147165644",
+    "firebase_url": "https://smart-lamp-iot-berbasis-esp32-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-lamp-iot-berbasis-esp32",
+    "storage_bucket": "smart-lamp-iot-berbasis-esp32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527147165644:android:ea4ca9062a540b01fd5f69",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAjyT7ZdSbJaW9UNP8-zzNAMLA9d1aPv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
